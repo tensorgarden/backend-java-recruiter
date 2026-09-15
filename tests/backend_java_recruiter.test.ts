@@ -708,6 +708,25 @@ describe("Backend Java/Kotlin Recruiter — demo data integrity", () => {
     }
   });
 
+  // A camera check alone does not expose proxy coaching or a handoff to another worker.
+  // Elevated identity follow-ups should keep the candidate's technical workspace observable.
+  it("elevated-risk identity follow-ups include supervised screen-share evidence", () => {
+    const elevatedIdentityFollowUps = demoCandidates.filter(
+      (candidate) =>
+        candidate.integrity.fraudRisk !== "low" &&
+        candidate.integrity.identityStatus !== "verified",
+    );
+    expect(elevatedIdentityFollowUps.length).toBeGreaterThan(0);
+
+    for (const candidate of elevatedIdentityFollowUps) {
+      const evidence = candidate.integrity.evidence.join(" ");
+      expect(
+        evidence,
+        `Candidate ${candidate.id} needs a supervised screen-share checkpoint for proxy-risk review`,
+      ).toMatch(/supervised screen-share|screen sharing|screen-share/i);
+    }
+  });
+
   it("unresolved identity checks include a physical liveness step before late stages", () => {
     const identityFollowUps = demoCandidates.filter(
       (candidate) => candidate.integrity.identityStatus !== "verified",

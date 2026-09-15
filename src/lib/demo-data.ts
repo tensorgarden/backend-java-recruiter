@@ -186,6 +186,7 @@ export const demoCandidates: Candidate[] = [
       reviewOwner: "Sanya Gupta",
       nextReviewAt: "2026-06-12T17:00:00Z",
       evidence: [
+        "Supervised screen-share kept the technical prompt and candidate workspace visible during the identity check",
         "GitHub maintainer identity matched long-running Kotlin commit history",
         "CloudScale employment verification is pending recruiter follow-up",
         "Camera-on identity liveness challenge and unexpected gRPC debugging follow-up scheduled to rule out deepfake or proxy use",
@@ -219,6 +220,7 @@ export const demoCandidates: Candidate[] = [
       reviewOwner: "Jenna Park",
       nextReviewAt: "2026-06-11T18:00:00Z",
       evidence: [
+        "Supervised screen-share kept the technical prompt and candidate workspace visible during the identity check",
         "Agency submission requires direct ID verification before technical panel",
         "TradeFlow work history verified through agency reference packet",
         "Camera-on identity liveness check and unexpected Kafka concurrency debugging follow-up scheduled before the technical panel",
@@ -384,6 +386,7 @@ export const demoCandidates: Candidate[] = [
       reviewOwner: "Derek Okonkwo",
       nextReviewAt: "2026-06-13T17:00:00Z",
       evidence: [
+        "Supervised screen-share kept the technical prompt and candidate workspace visible during the identity check",
         "Principal-level outreach needs identity follow-up before exploratory screen",
         "Oracle employment signals match public conference and patent history",
         "Camera-on identity liveness check and unexpected Kubernetes architecture follow-up scheduled to rule out deepfake or proxy use",
@@ -450,6 +453,7 @@ export const demoCandidates: Candidate[] = [
       reviewOwner: "Derek Okonkwo",
       nextReviewAt: "2026-06-11T16:00:00Z",
       evidence: [
+        "Supervised screen-share kept the technical prompt and candidate workspace visible during the identity check",
         "Agency profile has junior-to-mid title mismatch requiring recruiter follow-up",
         "StartupX work history awaits direct reference verification",
         "Camera-on identity liveness check and live Java portfolio walkthrough scheduled to reduce deepfake or proxy-work risk",
